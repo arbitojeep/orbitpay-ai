@@ -1,0 +1,1 @@
+PASS: rendered desktop + mobile preview, valid and blocked intent, approval disabled without testnet vault, no uncaught page errors; 390px no horizontal overflow.

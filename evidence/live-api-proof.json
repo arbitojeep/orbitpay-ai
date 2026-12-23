@@ -1,0 +1,76 @@
+{
+  "observedAt": "2026-12-23T12:05:11.149Z",
+  "challenge": {
+    "message": "Payment required",
+    "vendor": "Data API",
+    "amount": "1.25",
+    "asset": "XLM",
+    "network": "Stellar Testnet",
+    "purpose": "Purchase research dataset",
+    "note": "Local HTTP 402 demonstration, not x402-compliant"
+  },
+  "vault": {
+    "address": "GB3ZCB2MORVNQ62CFXRQA4YPCIEFXJBSWPGP7SOGHIEDOIGL2E3HL5ZT",
+    "owner": "GAR2ZFMAUW4VNULY5EYGKR4W5TTXJRXHC5LOTCBMQ6XQKDFVTH57ESWO",
+    "guard": "GB6QUKJYAD7ANTW6GWISBGHQREPWA4QO3KPKDRPICLEF75V3QVS7FPFL",
+    "merchant": "GAW5AQQVIXLLI34R6AOU4DES2ZVKB64MOUSNDKL3EMEDMU76UQZYMMOF",
+    "setupHash": "0e1dbf2cddef2eb3eac75da1358c34dd10d79a506ee2498da9649202a082d555",
+    "setupLedger": 6400769,
+    "network": "Stellar Testnet"
+  },
+  "payment": {
+    "id": "97e5dfc7-e48c-4d12-90a1-e35e5bcfc1ab",
+    "agent": "Research agent",
+    "vendor": "Data API",
+    "destination": "GAW5AQQVIXLLI34R6AOU4DES2ZVKB64MOUSNDKL3EMEDMU76UQZYMMOF",
+    "amount": "1.25",
+    "purpose": "Purchase research dataset",
+    "createdAt": "2026-12-23T12:05:04.720Z",
+    "digest": "9251e8aab7e1cb5898a00740f1fd6655ea165c8dfa6aa6deee749f47e4255ec1",
+    "reason": null,
+    "status": "settled",
+    "approvalAt": "2026-12-23T12:05:04.727Z",
+    "receipt": {
+      "hash": "1f24bebc3a03bd7920d565aabb486c40b2cf094e571246f018e9c0381468b3d8",
+      "ledger": 6400770,
+      "memo": "9251e8aab7e1cb5898a00740f1fd6655ea165c8dfa6aa6deee749f47e4255ec1",
+      "successful": true,
+      "source": "GB3ZCB2MORVNQ62CFXRQA4YPCIEFXJBSWPGP7SOGHIEDOIGL2E3HL5ZT",
+      "destination": "GAW5AQQVIXLLI34R6AOU4DES2ZVKB64MOUSNDKL3EMEDMU76UQZYMMOF",
+      "amount": "1.2500000",
+      "network": "Stellar Testnet",
+      "createdAt": "2026-12-23T12:05:08Z"
+    }
+  },
+  "blocked": {
+    "id": "26d758a4-8adb-45df-b9dc-57df9aca7f8e",
+    "agent": "Research agent",
+    "vendor": "Data API",
+    "destination": "GAW5AQQVIXLLI34R6AOU4DES2ZVKB64MOUSNDKL3EMEDMU76UQZYMMOF",
+    "amount": "9",
+    "purpose": "Purchase research dataset",
+    "createdAt": "2026-12-23T12:05:04.724Z",
+    "digest": "f46142881c864c768c99567932f75432deff87f2542e37d61200206a2984aab9",
+    "reason": "Per-payment limit exceeded",
+    "status": "blocked"
+  },
+  "delivered": {
+    "dataset": {
+      "name": "Demo research dataset",
+      "synthetic": true,
+      "records": [
+        {
+          "metric": "request_latency_ms",
+          "value": 120
+        },
+        {
+          "metric": "records_delivered",
+          "value": 100
+        }
+      ]
+    },
+    "transaction": "1f24bebc3a03bd7920d565aabb486c40b2cf094e571246f018e9c0381468b3d8"
+  },
+  "replayApprovalHttpStatus": 400,
+  "unpaidHttpStatus": 402
+}

@@ -1,0 +1,97 @@
+{
+  "createdAt": "2026-12-23T12:02:55.136Z",
+  "vault": {
+    "address": "GDN6VICUPTXZ5IHESGGTVCIX4EKPXTFIAUQLPIV5IQNTA4BJQEH6WXGB",
+    "owner": "GBFTHB6BYWUTI444262OFRNAKW2VGRQUFKYOSFTC3ERRMNUQE2QQTJOV",
+    "guard": "GATWTYBHYF6GH3JOL3JJJGSW5DIVIYPRRWT5MPVCFXY3DU47QQQV4DCS",
+    "merchant": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+    "setupHash": "d24e385f8b123066979e4b635c81fbe89d847a45ec3bf4d7565a9da036f802d8",
+    "setupLedger": 6400742,
+    "network": "Stellar Testnet"
+  },
+  "receipt": {
+    "hash": "29b59cf0bd6152b93fcdd6fa6bd4704bd42821ef20d6d59e3e9368e87bb8d640",
+    "ledger": 6400743,
+    "memo": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+    "successful": true,
+    "source": "GDN6VICUPTXZ5IHESGGTVCIX4EKPXTFIAUQLPIV5IQNTA4BJQEH6WXGB",
+    "destination": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+    "amount": "1.2500000",
+    "network": "Stellar Testnet",
+    "createdAt": "2026-12-23T12:02:53Z"
+  },
+  "blocked": {
+    "id": "f67f96f3-3119-4f1b-b9eb-26d0434f14e1",
+    "agent": "Research agent",
+    "vendor": "Data API",
+    "destination": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+    "amount": "9",
+    "purpose": "Over-limit request",
+    "createdAt": "2026-12-23T12:02:49.717Z",
+    "digest": "69eaf5625399552931f5a94d6930a94c003db67901360f0e813a2388e179158e",
+    "reason": "Per-payment limit exceeded",
+    "status": "blocked"
+  },
+  "intent": {
+    "id": "952f57a6-3774-41f4-9b1d-d94f3c11f8b9",
+    "agent": "Research agent",
+    "vendor": "Data API",
+    "destination": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+    "amount": "1.25",
+    "purpose": "Research dataset request",
+    "createdAt": "2026-12-23T12:02:49.716Z",
+    "digest": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+    "reason": null,
+    "status": "settled",
+    "approvalAt": "2026-12-23T12:02:49.717Z",
+    "receipt": {
+      "hash": "29b59cf0bd6152b93fcdd6fa6bd4704bd42821ef20d6d59e3e9368e87bb8d640",
+      "ledger": 6400743,
+      "memo": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+      "successful": true,
+      "source": "GDN6VICUPTXZ5IHESGGTVCIX4EKPXTFIAUQLPIV5IQNTA4BJQEH6WXGB",
+      "destination": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+      "amount": "1.2500000",
+      "network": "Stellar Testnet",
+      "createdAt": "2026-12-23T12:02:53Z"
+    }
+  },
+  "audit": [
+    {
+      "index": 0,
+      "type": "pending",
+      "id": "952f57a6-3774-41f4-9b1d-d94f3c11f8b9",
+      "detail": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+      "at": "2026-12-23T12:02:49.717Z",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "a090983b36368b23ae322be536f8429b7b555203bc39a5c1df5f6e252037f6c1"
+    },
+    {
+      "index": 1,
+      "type": "blocked",
+      "id": "f67f96f3-3119-4f1b-b9eb-26d0434f14e1",
+      "detail": "Per-payment limit exceeded",
+      "at": "2026-12-23T12:02:49.717Z",
+      "previous": "a090983b36368b23ae322be536f8429b7b555203bc39a5c1df5f6e252037f6c1",
+      "hash": "bb30ad3dcbe53259a1cec26cf0f9ceccceb519218492cd6742a872abd4d562d1"
+    },
+    {
+      "index": 2,
+      "type": "approved",
+      "id": "952f57a6-3774-41f4-9b1d-d94f3c11f8b9",
+      "detail": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+      "at": "2026-12-23T12:02:49.717Z",
+      "previous": "bb30ad3dcbe53259a1cec26cf0f9ceccceb519218492cd6742a872abd4d562d1",
+      "hash": "316d4fb830ea48dddbbe81bc9eb2e6d7bd4f0c9cd96c1a7085697869da79194f"
+    },
+    {
+      "index": 3,
+      "type": "settled",
+      "id": "952f57a6-3774-41f4-9b1d-d94f3c11f8b9",
+      "detail": "29b59cf0bd6152b93fcdd6fa6bd4704bd42821ef20d6d59e3e9368e87bb8d640",
+      "at": "2026-12-23T12:02:55.136Z",
+      "previous": "316d4fb830ea48dddbbe81bc9eb2e6d7bd4f0c9cd96c1a7085697869da79194f",
+      "hash": "146ca7f447fdb67d6dfe0a34d5c563f94339f9559040aae1afa1bae84df9b03c"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> orbitpay-ai@0.1.0 verify
+> node scripts/verify-proof.js --refresh
+
+PASS: intent hash, audit chain, confirmed native XLM payment, vault signer threshold and setup transaction.
+{
+  "hash": "29b59cf0bd6152b93fcdd6fa6bd4704bd42821ef20d6d59e3e9368e87bb8d640",
+  "ledger": 6400743,
+  "memo": "eb51b52f7aaa67ac81ba7040491e41c18ffe2e0e16b5b87733377c4dc4577ada",
+  "successful": true,
+  "source": "GDN6VICUPTXZ5IHESGGTVCIX4EKPXTFIAUQLPIV5IQNTA4BJQEH6WXGB",
+  "destination": "GA7ODS7YMPUORF5KQQXKV7F6M4CS6QSYKQCTV2ZSEF2DB37OA44W3TZV",
+  "amount": "1.2500000",
+  "network": "Stellar Testnet",
+  "createdAt": "2026-12-23T12:02:53Z"
+}

@@ -1,0 +1,5 @@
+
+> orbitpay-ai@0.1.0 smoke
+> node scripts/smoke.js
+
+PASS: HTML, assets, state endpoint, pending intent, missing-vault approval guard, cap and merchant rejection, human rejection, HTTP 402 challenge

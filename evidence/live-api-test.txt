@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> orbitpay-ai@0.1.0 live
+> node scripts/live-smoke.js
+
+PASS: live HTTP 402 → intent → human approval endpoint → confirmed testnet payment → synthetic data delivery; blocked 9 XLM; duplicate approval rejected.
+Ledger: 6400770 Transaction: 1f24bebc3a03bd7920d565aabb486c40b2cf094e571246f018e9c0381468b3d8

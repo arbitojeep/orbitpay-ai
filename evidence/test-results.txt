@@ -1,0 +1,21 @@
+
+> orbitpay-ai@0.1.0 test
+> node --test
+
+✔ exact decimal stroops and rejection of invalid values (1.221635ms)
+✔ allowlist and per-request rule (1.590545ms)
+✔ approval rechecks cumulative budget including in-flight reservations (5.105581ms)
+✔ duplicate approvals, replay and rejected intents are refused (0.433374ms)
+✔ ambiguous network result conservatively retains reservation (0.370947ms)
+✔ mismatched or unsuccessful proof is not settled (0.276381ms)
+✔ intent digest catches mutations; audit events form a verifiable hash chain (0.273369ms)
+✔ daily budget resets at UTC boundary (0.241034ms)
+✔ signed Stellar XDR encodes exact payment, memo and both signatures (16.361341ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 583.961401

@@ -1,0 +1,2 @@
+PASS: Chromium rendered dashboard, vault setup, policy block, human-click approval, payment receipt, paid API access; no uncaught page errors.
+PASS: responsive mobile page has no horizontal overflow at 390px.

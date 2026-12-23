@@ -40,7 +40,7 @@ Policy is enforced by a single local application process, demo signer keys share
 - [x] Verified browser workflow and mobile responsive layout
 - [x] README with run instructions, honest limitations and proof
 - [ ] Verify current official eligibility, AI-tool disclosure requirements, deadline and judging rules
-- [ ] Publish repository with the exact source and proof files (public)
+- [x] Publish repository with source and proof files (public)
 - [ ] Record real demo, if feasible
 - [ ] Enter actual participant/team information and required links
 - [ ] Review submission truthfulness, ownership and eligibility; submit before deadline

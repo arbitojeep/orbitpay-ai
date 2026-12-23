@@ -1,0 +1,31 @@
+import chromium from '@sparticuz/chromium';
+import {chromium as playwright} from 'playwright-core';
+import {spawn} from 'node:child_process';
+import assert from 'node:assert/strict';
+const server=spawn(process.execPath,['src/server.js'],{env:{...process.env,PORT:'3391'},stdio:['ignore','pipe','pipe']});
+let browser;
+try {
+ await new Promise((res,rej)=>{const timer=setTimeout(()=>rej(Error('Server timeout')),10000);server.stdout.once('data',()=>{clearTimeout(timer);res();});});
+ browser=await playwright.launch({executablePath:await chromium.executablePath(),args:chromium.args,headless:true});
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:3391/');
+ await page.getByRole('button',{name:'Connect testnet vault'}).click();
+ await page.getByText('Testnet vault created.').waitFor({timeout:180000});
+ await page.getByRole('button',{name:'Try valid intent'}).click();
+ await page.getByText('Valid intent awaits human approval.').waitFor();
+ await page.getByRole('button',{name:'Try over-limit intent'}).click();
+ await page.locator('#intents').getByText('Per-payment limit exceeded',{exact:true}).waitFor();
+ await page.screenshot({path:'evidence/dashboard.png',fullPage:true});
+ await page.getByRole('button',{name:'Approve & pay'}).click();
+ await page.getByText('Payment confirmed and verified against the intent.').waitFor({timeout:180000});
+ await page.getByRole('button',{name:'Retrieve paid demo data'}).click();
+ await page.getByText('Synthetic dataset delivered:',{exact:false}).waitFor();
+ await page.screenshot({path:'evidence/settled-dashboard.png',fullPage:true});
+ assert.deepEqual(errors,[]);
+ console.log('PASS: Chromium rendered dashboard, vault setup, policy block, human-click approval, payment receipt, paid API access; no uncaught page errors.');
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:'evidence/mobile-dashboard.png',fullPage:true});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
+ console.log('PASS: responsive mobile page has no horizontal overflow at 390px.');
+}finally{if(browser)await browser.close();server.kill();}

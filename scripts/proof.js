@@ -1,0 +1,14 @@
+import {writeFile} from 'node:fs/promises';
+import {Gate} from '../src/policy.js';
+import {initVault,publicVault,pay} from '../src/stellar.js';
+const vault=await initVault();
+const gate=new Gate({'Data API':vault.merchant});
+const allowed=gate.propose({vendor:'Data API',amount:'1.25',purpose:'Research dataset request'});
+const denied=gate.propose({vendor:'Data API',amount:'9',purpose:'Over-limit request'});
+if(denied.status!=='blocked')throw Error('Policy failed');
+const intent=gate.begin(allowed.id);
+const receipt=await pay(intent,vault);
+gate.settle(intent.id,receipt);
+const proof={createdAt:new Date().toISOString(),vault:publicVault(vault),receipt,blocked:denied,intent:gate.intents.get(allowed.id),audit:gate.audit};
+await writeFile('evidence/testnet-proof.json',JSON.stringify(proof,null,2)+'\n');
+console.log(JSON.stringify(proof,null,2));

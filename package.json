@@ -1,0 +1,26 @@
+{
+  "name": "orbitpay-ai",
+  "version": "0.1.0",
+  "description": "Human-approved bounded agent payments on Stellar Testnet",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "proof": "node scripts/proof.js",
+    "verify": "node scripts/verify-proof.js",
+    "agent": "node scripts/agent.js",
+    "smoke": "node scripts/smoke.js",
+    "live": "node scripts/live-smoke.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true
+}
